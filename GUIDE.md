@@ -35,12 +35,14 @@ Best = done in BizHawk with real inputs on Oak's screen. "Before" is the best WR
 
 | Pokemon | Course | Best | Before (WR / TAS) | Idea | Room left |
 |---|---|---|---|---|---|
-| Bulbasaur | River | **6010** | 5910 / - | 2 balls and 8 apples walk all three to one spot; front one at the top of its happy jump | best aims 6030; on paper 6100 to 6135 |
+| Arcanine | Volcano | **6200** | about 5780 / 5930 (Icy) | gas on the front one makes it shake its head, last apple makes the other two run in | levels off at 6200; placed by hand about 6325 |
+| Bulbasaur | River | **6120** | 5910 / - | all three gathered early; front one at the top of its happy jump, one running in, one eating | search tops out at 6130; placed by hand 6250 to 6280 |
 | Butterfree | Beach | **5010** | 4920 / 4940 (CoolHandMike, KM) | triple: three balls make the far one dodge upward into frame | 5030 to 5050 simulated |
-| Charmander | Volcano | **6710** | 6520 / 6570 | all 6 at a new spot further up the course | mostly luck of the last throw |
+| Charmander | Volcano | **6780** | 6520 / 6570 | all 6 on the ledge further up the course, 8 apples, each thrown many times and replanned | 6844 simulated, real photos come out 40 to 70 lower |
 | Cloyster | River | **5310** | 5240 / 5260 | ride the other edge of the river; apple turns the middle one to face the camera | about 5320 |
 | Ditto | Cave | **6230** | 5910 / - | start chosen so the three stand close together, all eat in step, photo when they stretch tall | placed by hand 6250 to 6270, limit 6300 |
 | Grimer | Cave | **4370** | 4300 / - | photo while the main one evolves, two others behind | about 4380 |
+| Growlithe | Volcano | **6230** | 6120 / - | one shaking its head, one eating, one standing | about 6240; placed by hand 6330 |
 | Jigglypuff | Cave | **6590** | 6550 / 6570 (Icy) | hits on the way set when each one starts to dance, one apple on each dancer sets its pose | 6600 never found |
 | Magnemite | Tunnel | **5100** | 4620 / - | two stacked, third flies past the camera, ball hits at the photo | about 5140 on paper |
 | Metapod | River | **4880** | - / 4840 | drop all four, then a 5th throw makes the far one jump up | 0 to 20 |
@@ -77,29 +79,18 @@ Best = done in BizHawk with real inputs on Oak's screen. "Before" is the best WR
 | Slowpoke | River | **4540** | 4400 single cap | two in one photo, 6 snap throws walk the far one uphill | nothing higher found around this ride |
 | Snorlax | Beach | **4080** | - / 4060 (CoolHandMike, KM) | third song early, wake into the dance, time 25.0 | hill hides about 17% |
 
-### Being worked on by Roundy (state on 29 December 2026)
-
-Ask Roundy before starting one of these, so that nobody does the same work twice.
-
-| Pokemon | To beat | State |
-|---|---|---|
-| Growlithe | WR 6120, no TAS | First full ride tied 6120. A better plan simulates at 6230 and is being ridden |
-| Charmander | own TAS 6710 | Looking for more |
-| Bulbasaur | own TAS 6010 | Looking for more |
-
 ---
 
 ## 3. Open ideas, best first
 
 1. **Snap throws on more courses.** They reach places normal throws cannot. They gave Slowpoke +110 and opened up Sandshrew. Exact on River and Volcano, landing accuracy on Volcano still rough.
-2. **Arcanine.** WR about 5780, TAS 5930. Needs three Arcanines all shaking their heads (ball gas within 150 units). Each lava pool gives 20% Arcanine, 50% Growlithe, 30% nothing. A route to three is known, and the luck is predictable. Never tried for score in BizHawk. Formula cap 6400.
-3. **Sandshrew pushed closer.** The game's code lets the 1st one be pushed while it pops out. Simulated pictures reach about 5990. Never built into a ride.
-4. **Poliwag, other jump timings.** Layouts at 6230 and 6340 exist in simulation. What is missing is a launch order that gives that timing.
-5. **Vulpix, one knocked over in front (the WR's setup).** 5860 to 5900 placed by hand. Two long rounds of searching gave rides of 5690 to 5730. It needs a new idea, not more tuning.
-6. **Geodude slide.** The current route is nearly used up. Sliding both of the last two simulates at 4700+, but about 40 tries pushed the left one the wrong way. Untested: get the Sandslash to the wall side of it first. In the first three Geodudes, Icy's slide goes further than the one here, so a better placement exists.
-7. **Porygon.** About 6150 simulated. Needs a new way to hold the cart during the zoomed pan.
-8. **Pidgey.** The far one dipping 155 units or more would beat 5670. An old deep-dive glitch (R) is still unidentified.
-9. **Squirtle.** Only one way of bringing them ashore was searched deeply. With five, the best real photo in the old emulator was 5500, and no set of direct hits was found that puts all five on one side.
+2. **Sandshrew pushed closer.** The game's code lets the 1st one be pushed while it pops out. Simulated pictures reach about 5990. Never built into a ride.
+3. **Poliwag, other jump timings.** Layouts at 6230 and 6340 exist in simulation. What is missing is a launch order that gives that timing.
+4. **Vulpix, one knocked over in front (the WR's setup).** 5860 to 5900 placed by hand. Two long rounds of searching gave rides of 5690 to 5730. It needs a new idea, not more tuning.
+5. **Geodude slide.** The current route is nearly used up. Sliding both of the last two simulates at 4700+, but about 40 tries pushed the left one the wrong way. Untested: get the Sandslash to the wall side of it first. In the first three Geodudes, Icy's slide goes further than the one here, so a better placement exists.
+6. **Porygon.** About 6150 simulated. Needs a new way to hold the cart during the zoomed pan.
+7. **Pidgey.** The far one dipping 155 units or more would beat 5670. An old deep-dive glitch (R) is still unidentified.
+8. **Squirtle.** Only one way of bringing them ashore was searched deeply. With five, the best real photo in the old emulator was 5500, and no set of direct hits was found that puts all five on one side.
 
 **Checked. Don't redo without a new idea:** stump Pikachu (hard limit about 7250 against the 8000 WR), two Goldeen at once, a third Dratini, Mew without breaking the barrier, a floating Grimer, Slowbro roaming for score, three Electrodes, luring Meowth 2 out from behind the bush, a second Magneton, all three Starmies at once, a 4th Zubat, a 4th Ditto, the biting Shellder as an extra, Jigglypuffs photographed back at the Koffings (6400 at most).
 
@@ -108,7 +99,7 @@ Ask Roundy before starting one of these, so that nobody does the same work twice
 ## 4. Method
 
 1. **Break down the target.** Write the WR or TAS score as (special + size + pose) x2 + bonus. Find which term still has room. When size and pose are capped, all effort goes into the bonus.
-2. **Test the simulator on this Pokemon before any big search.** Compare it with a recording or a short real ride: positions, reactions and photo score. Test again after every change to it. Two full Growlithe rides only tied the WR after a simulated 6200, because the pushing between them was slightly wrong.
+2. **Test the simulator on this Pokemon before any big search.** Compare it with a recording or a short real ride: positions, reactions and photo score. Test again after every change to it. Two full Growlithe rides only tied the WR after a simulated 6200, because the pushing between them was slightly wrong. After it was fixed against recordings, the next ride gave 6230.
 3. **Rebuild the target's own photo in the simulator first.** Brute force the camera and small position changes there before trying other layouts.
 4. **Read the game's code for that Pokemon** (github.com/ethteck/pokemonsnap): states, reactions to apple, ball, flute, photo and touch, random picks, spawn triggers, where it may walk, which animation gives which pose. Most breakthroughs came from here.
 5. **Compute a ceiling before building anything.** Score thousands of calculated photos over reachable cart spots, animation times and Pokemon positions. If the ceiling does not beat the target, change the lineup, not the aim.
@@ -164,7 +155,7 @@ Ask Roundy before starting one of these, so that nobody does the same work twice
 - **Zoomed:** each input turns the view 0.0003125 rad per unit of stick x (+x = yaw down) and 0.0001875 rad per unit of y (+y = up). Below 7 is ignored. Only the total counts, so a smooth curve reaches the same aim as a jerk.
 - **Shifting the aim grid:** about 3 frames of stick just before Z move it by a fraction of a step. Use this when the winning spot is smaller than one step.
 - **Zoom needs about 12 to 16 inputs** before a photo can be taken.
-- **Only every 2nd step can be photographed.** Animation times come in two sets. To reach the other set, shift the timing by an odd number of steps earlier in the ride: a C turn, a wake-up, or a pause with an odd gap (31 inputs is the shortest).
+- **Only every 2nd step can be photographed.** Which ones (odd or even) can change between rides, so check one real photo first. Animation times come in two sets. To reach the other set, shift the timing by an odd number of steps earlier in the ride: a C turn, a wake-up, or a pause with an odd gap (31 inputs is the shortest).
 - **The photo shows the last drawn step,** with the camera of the step before in some setups. Check which step your photo really shows, then aim for it.
 - **Letting go of the stick lets the view spring back up** by about 0.08 rad. Throw low shots while still holding down.
 
@@ -188,7 +179,7 @@ Ask Roundy before starting one of these, so that nobody does the same work twice
 
 ## 9. Pokemon behaviour
 
-- **They push each other apart** to a fixed distance: Charmander 108, Vulpix 102, Squirtle 110, Ditto 120, Sandshrew 136, Growlithe 163, Bulbasaur 180. This limits every group photo. The centre of the push moves with the animation.
+- **They push each other apart** to a fixed distance: Charmander 108, Vulpix 102, Squirtle 110, Ditto 120, Sandshrew 136, Growlithe 163, Bulbasaur 180, Arcanine 294. This limits every group photo. The centre of the push moves with the animation.
 - **Sizes change through an animation.** Ditto nearly doubles while eating. Find the tallest frame and get everyone to it in step.
 - **Walks have only 3 fixed paths each** in Cave. List the tree of reachable places, choose a route, and retry at each decision until the random numbers pick it. Far faster than steering blindly.
 - **Walkers next to a wall** mostly fail to walk, so they stay put. They check about 130 units ahead for blocked ground.

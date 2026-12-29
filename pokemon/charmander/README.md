@@ -1,3 +1,14 @@
+# Charmander (Volcano): 6780, 2026-12-29
+**6780 = (950 + 1200) x2 + 2480**, on Oak's screen from the menu. All 6 Charmanders at a spot a little earlier on the ledge (cart about 4.76 to 4.80). Read edge2/README.md for the chain, method and tools. Pictures: oak_photo_6780.jpg, oak_score_6780.jpg.
+- Room left: the search levels off at 6844 simulated, and real photos come out 40 to 70 lower. This is the best part of the edge found (search, not proof). Layouts with the cart parked at the egg were not tried.
+- Throw each apple many times for real with exact aim, and plan again after each.
+- A turning Charmander finishes turning to its old target before it looks again. With that in the simulator the crowd matched within 0.3 units.
+- One jumping right on top of its apple turns unpredictably, so rate a throw from the real state 27 steps after it.
+- Apples on the ground hide other Charmanders (about 40 points).
+- Idle ones within 333 of the camera stop, turn to it and roar over and over.
+
+---
+# Earlier version
 # Charmander (Volcano), new spot further up the course (section 4, p 4.82)
 BEST: 6710 = (910 + 1200) x2 + 2490, on Oak's screen from the menu (2026-12-26). Charmander6710.bk2, new/fullF.p (inputs), new/oakh.p (menus), mk6710.py. Chain: H_5 -> K1412_6 (run7) -> N84_7_6663 (lot9) -> sw_N84_7_6663_931.p row 0 (sh4).
 Before that: 6650 (Charmander6650.bk2) and 6660 (Charmander6660.bk2), group N38_7_6675 from G10a_6.

@@ -18,12 +18,11 @@
 ## Best scores so far (Roundy's projects)
 - Beach: Butterfree 5010, Lapras 3580, Meowth 4520, Pidgey 5670, Scyther 4600, Snorlax 4080
 - Tunnel: Diglett 3940, Dugtrio 4910, Electrode 5250 (tie), Kakuna 4730, Magnemite 5100
-- Volcano: Charizard 4500 (tie), Charmander 6710, Rapidash 5840, Vulpix 5730
-- River: Bulbasaur 6010, Cloyster 5310, Metapod 4880, Poliwag 5930, Porygon 6070, Shellder 5360, Slowbro 4970, Slowpoke 4540
+- Volcano: Arcanine 6200, Charizard 4500 (tie), Charmander 6780, Growlithe 6230, Rapidash 5840, Vulpix 5730
+- River: Bulbasaur 6120, Cloyster 5310, Metapod 4880, Poliwag 5930, Porygon 6070, Shellder 5360, Slowbro 4970, Slowpoke 4540
 - Cave: Ditto 6230, Grimer 4370, Jigglypuff 6590, Jynx 4490, Muk 4500, Zubat 5120
 - Valley: Dratini 4800, Geodude 4640, Graveler 5980, Sandshrew 5810, Squirtle 6110, Starmie 5110, Staryu 4620
-- Roundy was working on Growlithe, Charmander and Bulbasaur on 29 December 2026. Ask before starting those.
-- Best open ideas: snap throws on more courses, Arcanine, Sandshrew pushed closer (GUIDE.md, section 3).
+- Best open ideas: snap throws on more courses, Sandshrew pushed closer (GUIDE.md, section 3).
 
 ## To ask the person
 - Author name for BK2 files, how smooth the camera should look, which Pokemon to start with.

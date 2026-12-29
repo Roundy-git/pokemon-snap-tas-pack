@@ -2,7 +2,7 @@
 
 From Roundy, 29 December 2026. Free for anyone in the community to use.
 
-This pack holds what two Claude projects learned while making Pokemon Snap high score TASes: how scoring works, how the game behaves, the search tools, and 41 finished TAS files. Load it into your own Claude and it can carry on from there.
+This pack holds what two Claude projects learned while making Pokemon Snap high score TASes: how scoring works, how the game behaves, the search tools, and 43 finished TAS files. Load it into your own Claude and it can carry on from there.
 
 ## If you only want the TASes
 
@@ -51,5 +51,6 @@ The right ROM has this sha1: `edc7c49cc568c045fe48be0d18011c30f393cbaf`
 
 - The BK2 files start from the save state in `NewSnorlax4060.bk2` by **CoolHandMike and KM**.
 - Slowbro 4970, Poliwag 5930, Starmie 5110 and Jigglypuff 6590 start from **Icy's** save state and build on Icy's runs. Icy is named as an author in those files.
+- Arcanine 6200 uses Icy's inputs for its first 3,803 frames, and names Icy as an author.
 - Many of the best ideas in these notes came from Roundy and Icy.
 - The game code notes rely on the decompilation at github.com/ethteck/pokemonsnap.

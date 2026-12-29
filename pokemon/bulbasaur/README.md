@@ -1,3 +1,21 @@
+# Bulbasaur (River): 6120, 2026-12-29
+**6120 = (1000 size + 1200 pose) x2 + 1720**, on Oak's screen with real inputs. Beats the WR 5910. The BK2 replays the photo identically. Picture: Bulbasaur6120_photo.jpg. Simulator, search and how-to: sim2/README.md.
+
+- Same photo as the 6010 below: front one at the top of its happy jump (1200 pose), one running in behind, the third eating beside it. All three are gathered about 600 steps earlier.
+- Room left: the search tops out at 6130 from several starts (search, not proof). Placed by hand 6250 to 6280. The missing points are in the back one (about 560 of 768 pixels).
+- Lower on paper: two running in under the jump about 6050, two jumping at once about 6090, one knocked down by a ball about 5960.
+
+## Exact rules (simulator matched 750 steps of a real ride within 1 unit)
+- Two of the three are buried and need a direct ball hit.
+- A direct ball hit on a free one throws it about 500 units in the ball's direction over about 38 steps. It then lies and gets up, deaf for 239 steps in all. This can move one on purpose.
+- An apple landing within 600 calls every free one, also while running or eating. A direct apple hit makes one deaf for about 114 steps.
+- They push apart below 180 (in 3D). The collision centre rises about 200 at the top of the jump, so others can slip under a jumping one.
+- Keep them busy with apples (idle under 120 steps) and nothing is random, so whole rides can be planned.
+- When the same animation starts again, it runs one tick ahead.
+- A new random start gave more than polishing. Gather all three early first (`ga.py`), save many such starts, then search the photo.
+
+---
+# Earlier version
 # Bulbasaur (River) 6010, 2026-12-26
 Beats the WR 5910. 6010 = (960 size + 1200 pose) x2 + 1690, on Oak's screen with real inputs. No Bulbasaur TAS was known before.
 - `Bulbasaur6010.bk2`: BizHawk 2.10, Ares64, 5449 inputs, author Roundy, photo at input 2919. Playing the BK2 gives a byte-identical photo.

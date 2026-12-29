@@ -1,4 +1,23 @@
-# Growlithe (Volcano): simulated plan, 2026-12-29. No TAS yet. Roundy is riding a newer version of this plan (first ride 6120, new plan 6230 simulated), so ask before starting.
+# Growlithe (Volcano): 6230 done 2026-12-29 (WR 6120, first TAS)
+**6230 = (1000 size + 1300 pose) x2 + 1630**, real inputs from the menu, BK2 photo replays identically. Files: Growlithe6230.bk2 / .mp4 / _photo.jpg / _oak.jpg. Work, states, tools: ride3/ (paths point at /srv/gw).
+## The ride
+- Three Growlithes out of three pools with Pester Balls (pool luck steered with R), then 3 apples and 1 Pester Ball (plan_r.p). Photo in block 5, 73 steps after the last throw: one shaking heads (main, shake time 41), one eating, one standing.
+- States: d0 (all three out), r2, r3, r4 (38 steps before the photo). PH_r4f.p entry 0 is the photo.
+## Room left
+Search levels off at 6230 to 6240 in the game's scorer (search, not proof); placed by hand 6330, formula 6600.
+## Simulator facts found by comparing with real rides (reg.py: six recorded stretches match to about 0.1 units)
+1. Push and item bounces use the collision centre of the NEXT animation time (LAGQ, LAGI = -1).
+2. The photo shows the animation of its step, but the places, turns and camera of the step before. In the first step of a new animation the picture still shows the old one, moved on by one step (photo() in ds.c).
+3. Apples in lava sink for 59 steps and still call them; they, and apples past their time, vanish one step later than first modelled.
+4. HIT and SHAKE end one step before the animation length.
+5. Reads of the game are often half finished: compare each read with before and after the push and one step old (fitw.py, raw3.py, itm.py). Never correct places from one read.
+6. Random numbers: seed 0x80040F40; holding R draws 8 per 2 steps, so R time while the ball flies picks the pool result (spawn.py).
+## Method that worked
+s2.py (rough search), s3.py (polish by picture), gpol.py (small changes judged by the GAME'S OWN scorer through syn.py, which builds photo records from simulated worlds), live.py (ride throw by throw), a2.py, fine.py (aim), ph2.py (real photos), fin.py, chkm.py, vid.sh.
+Test first: val3.py and reg.py (photos and movement against real rides). Two earlier rides only tied at 6120 because this was not done.
+
+# Older notes: first simulated plan
+# Growlithe (Volcano): simulated plan, 2026-12-29, before the ride
 Target: WR 6120 = (1000 size + 1300 pose) x2 + 1520 (youtu.be hhI3pJSF4ls), three side by side, all shaking heads after one Pester Ball. No TAS known.
 
 ## Best plan: 6200 in the game's scorer (full simulated sequence)
@@ -16,7 +35,5 @@ Four apples gather all three near the edge, then one Pester Ball bursts so that 
 - Push spacing 162.8, hit ball radius 81.4 with its centre 57.7 above the feet. Run 5.28 per step, stop 100 from the apple. Eating 0.5 per step, loop 240 steps, tallest at times 48 and 84-96. Every apple landing within 600 calls all that are not shaking.
 - They stand on a flat plateau (height 300), x below about -150, camera about 95 higher.
 - WR throws the ball by looking down zoomed, letting go of Z for an instant, throwing, zooming again. About 70 steps before the photo.
-## NOT checked in the game
-Pool luck and exact standing places after the jump, random walking before the first apple, whether the four apples can be thrown in time from the moving cart (spots are 350 to 1100 from the road), apple rolling, smoke at 43 steps after the burst, apples hiding legs. Cart speed between ball and photo is an average. Pose times are rounded to 2-7 frames.
 ## Tools (sim/, paths point at /srv/g and /srv/sim/s)
 base.py, fetch.py (poses), ann.py/ref.py (free placement), con.py/con1.py (rules), cr.c (crowd), dyn.py (walking), dyn2.py (plus ball flight), ver*.py (game scorer), pic.py.
