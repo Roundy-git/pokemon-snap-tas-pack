@@ -1,0 +1,4 @@
+#include "vs.c"
+#include <time.h>
+static double now(){struct timespec q;clock_gettime(CLOCK_MONOTONIC,&q);return q.tv_sec+q.tv_nsec*1e-9;}
+void tm_(const Course*C,const W3*w0){ int N=400; double t=now(); for(int r=0;r<300;r++){ W3 w=*w0; for(int i=0;i<N;i++)wstep(C,&w,0,0,0);} printf("wstep %.2f us\n",(now()-t)/300/N*1e6); t=now(); for(int r=0;r<300;r++){ S s=w0->c; for(int i=0;i<N;i++)step(C,&s,0,0,0);} printf("cart %.2f us\n",(now()-t)/300/N*1e6); W3 w=*w0; t=now(); float q=0; for(int r=0;r<100000;r++){Gr g; ground(C,w.c.blk,w.v[0].x+r*.001f,w.v[0].z,&g);q+=g.h;} printf("ground %.3f us %f\n",(now()-t)/1e5*1e6,q); It it=w0->it[0]; for(int i=0;i<8;i++)printf("%d ",w0->it[i].state); it.state=1; it.pos[1]+=400; t=now(); for(int r=0;r<100000;r++){It z=it; itstep(C,w.c.blk,&z,0,0);} printf("item %.3f us\n",(now()-t)/1e5*1e6); }

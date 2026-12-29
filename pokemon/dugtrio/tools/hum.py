@@ -1,0 +1,29 @@
+# odds under human-sized error. each centre gets many jittered shots, real scoring. args seed secs centres.p out
+import dg; from dg import *; import time,shutil
+from emu import Emu
+sd=int(sys.argv[1]); TL=float(sys.argv[2]); random.seed(sd); C=pickle.load(open(sys.argv[3],'rb'))[(sd-1)%4::4]
+R=[]; st={}; t0=time.time(); e=Emu('/tmp/w/snap.z64','hu%d'%sd); shutil.copy('/tmp/w/stub.st',e.R+'state/')
+SM,SC,SY,SP=[float(x) for x in sys.argv[5].split(',')]; i0=[0]
+def gen():
+    o=[]
+    for _ in range(100):
+        i=i0[0]%len(C); i0[0]+=1; c=C[i]; g=random.gauss
+        dm=g(0,SM); dc=g(0,SC); mt=c[0]+dm; cp=max(0,min(1,c[1]+dc))
+        # the player aims at the same point on the Dugtrio, so aim follows the camera position
+        E0=eye(c[0],c[1]); E=eye(mt,cp); a=lambda E:math.atan2(1137-E[0],1462.78-E[2])
+        k=c[5]
+        o.append((i,(mt,cp,c[2]+a(E)-a(E0)+g(0,SY),c[3]+g(0,SP),c[4],k)))
+    return o
+def feed():
+    st['c']=gen()
+    for i,(_,c) in enumerate(st['c']): e.wr(0x80510000+i*0x3a0,photo(*c))
+    e.ww(0x8050000c,0); e.ww(0x80500008,0); e.ww(0x80500010,0); e.ww(0x80500004,100)
+def cb(e):
+    if e.f==5: e.load('stub.st')
+    if e.f==12: feed()
+    if e.f>12 and e.w(0x80500008)==100:
+        for i,(ci,c) in enumerate(st['c']):
+            r=parse(e.rd(0x80680000+i*0x180,0x180)); R.append((C[ci],r['score'],r['same'],c))
+        if time.time()-t0>TL: e.stop()
+        else: feed()
+e.run(cb); pickle.dump(R,open(sys.argv[4]+'%d.p'%sd,'wb'))

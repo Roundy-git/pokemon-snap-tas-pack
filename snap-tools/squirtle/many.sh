@@ -1,0 +1,1 @@
+cd /tmp/w/emu; for j in "$@"; do t=$(echo "$j"|sed 's/.*"tag":"\([^"]*\)".*/\1/'); (timeout 110 xvfb-run -a python3 sqbot.py "$j" 2>&1 | grep -v "^LOG\|^exec" >/tmp/w/$t.txt) & sleep .3; done; wait; for j in "$@"; do t=$(echo "$j"|sed 's/.*"tag":"\([^"]*\)".*/\1/'); echo "== $j"; cat /tmp/w/$t.txt; done

@@ -1,0 +1,10 @@
+from G import *
+g=P('a5'); e=g.e; g.load('Ar60'); LOG=[]; g.on=lambda s:LOG.append(full(s))
+throw_to(g,870,-2950); ride(g,60); print(g.desc())
+throw_to(g,1300,-2900,hi=.2); ride(g,60); print(g.desc())
+throw_to(g,1190,-3150); ride(g,60); print(g.desc())
+ride(g,60);print(g.desc())
+throw_to(g,1500,-3650); ride(g,60); print(g.desc())
+ride(g,120,'',40); g.save('t5a'); e.shot('/srv/bz/w/bb3.png')
+ride(g,200,'',40)
+pickle.dump(LOG,open('log5.p','wb')); e.close()

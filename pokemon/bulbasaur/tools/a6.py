@@ -1,0 +1,12 @@
+from G import *
+g=P('a6'); e=g.e; g.load('r60'); LOG=[]; g.on=lambda s:LOG.append(full(s)); t0=time.time()
+trk(g,T_hit((600,149,-2747)),'B'); ride(g,1)
+while g.q()[0]<.80: g.step()
+trk(g,T_land(g,870,-2950)); print(g.desc(),time.time()-t0)
+while g.q()[0]<.93: g.step()
+trk(g,T_hit((1368,263,-4224)),'B'); ride(g,70); print(g.desc(),time.time()-t0)
+trk(g,T_land(g,1140,-2990)); ride(g,40); print(g.desc()); g.save('G1')
+trk(g,T_land(g,1700,-4400)); ride(g,40); print(g.desc())
+trk(g,T_land(g,1380,-3430)); ride(g,40); print(g.desc())
+ride(g,150,'',50); g.save('G2')
+pickle.dump(LOG,open('log6.p','wb')); print(time.time()-t0); e.shot('/srv/bz/w/bb3.png'); e.close()

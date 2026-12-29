@@ -1,0 +1,1 @@
+cd /tmp/w/emu; for t in "$@"; do (timeout 110 xvfb-run -a python3 odds.py "$(cat /tmp/w/$t.json)" >/tmp/w/$t.txt 2>&1) & sleep .4; done; wait; for t in "$@"; do echo "== $t"; grep "^EV\|Error" /tmp/w/$t.txt; done

@@ -1,0 +1,6 @@
+s=open('j1.py').read()
+s=s.replace("V=3.3; N=110","V=4.1; N=110; T0=float(sys.argv[4]) if len(sys.argv)>4 else 0")
+s=s.replace("    T=int(c[2]); path","    if T0: c[0]=round(c[0]); c[2]=T0+c[0]\n    tf=c[3]+max(0,c[5])/.0147+3; c[1]=max(c[1],-2637+.30*(c[0]-tf)+V*tf)\n    T=int(c[2]); path",1)
+s=s.replace("Ts=[T for T in range(4000,4480) if","Ts=[T for T in (range(4000,4480) if not T0 else [int(T0+q[2]+i) for i in range(-14,15)]) if").replace("rng.normal()*10,T,0","-30+rng.uniform(0,80),T,0")
+s=s.replace("'j1_%g_%g.p'%(G1,G2)","'j3_%g_%g_%g.p'%(G1,G2,T0)").replace("abs(bob(T)-q[4])<8","abs(bob(T)-q[4])<(18 if T0 else 8)").replace("<=1 and","<=(3 if T0 else 1) and")
+open('j3.py','w').write(s)

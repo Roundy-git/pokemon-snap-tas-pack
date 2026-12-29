@@ -1,0 +1,11 @@
+MovieVersion BizHawk v2.0
+Author Roundy
+emuVersion Version 2.10
+OriginalEmuVersion Version 2.9.1
+Platform N64
+GameName Pokemon Snap (USA)
+SHA1 EDC7C49CC568C045FE48BE0D18011C30F393CBAF
+Core Ares64
+rerecordCount 16654
+StartsFromSavestate True
+

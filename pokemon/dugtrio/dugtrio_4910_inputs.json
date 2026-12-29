@@ -1,0 +1,2042 @@
+[
+{
+"frame": 1,
+"frames": 5,
+"buttons_hex": "0x0"
+},
+{
+"frame": 6,
+"frames": 382,
+"buttons_hex": "0x1000"
+},
+{
+"frame": 388,
+"frames": 6,
+"buttons_hex": "0x2b00020"
+},
+{
+"frame": 394,
+"frames": 1,
+"buttons_hex": "0x2b40020"
+},
+{
+"frame": 395,
+"frames": 1,
+"buttons_hex": "0x2bc0020"
+},
+{
+"frame": 396,
+"frames": 1,
+"buttons_hex": "0x2c30020"
+},
+{
+"frame": 397,
+"frames": 1,
+"buttons_hex": "0x2c90020"
+},
+{
+"frame": 398,
+"frames": 1,
+"buttons_hex": "0x2cf0020"
+},
+{
+"frame": 399,
+"frames": 1,
+"buttons_hex": "0x2d40020"
+},
+{
+"frame": 400,
+"frames": 1,
+"buttons_hex": "0x2d80020"
+},
+{
+"frame": 401,
+"frames": 1,
+"buttons_hex": "0x2dc0020"
+},
+{
+"frame": 402,
+"frames": 1,
+"buttons_hex": "0x18b00020"
+},
+{
+"frame": 403,
+"frames": 1,
+"buttons_hex": "0xab00020"
+},
+{
+"frame": 404,
+"frames": 1,
+"buttons_hex": "0x5b00020"
+},
+{
+"frame": 405,
+"frames": 1,
+"buttons_hex": "0x5c00020"
+},
+{
+"frame": 406,
+"frames": 1,
+"buttons_hex": "0x5fa00a0"
+},
+{
+"frame": 407,
+"frames": 1,
+"buttons_hex": "0x6fe0020"
+},
+{
+"frame": 408,
+"frames": 1,
+"buttons_hex": "0x2fd0020"
+},
+{
+"frame": 409,
+"frames": 1,
+"buttons_hex": "0x3fb0020"
+},
+{
+"frame": 410,
+"frames": 1,
+"buttons_hex": "0x3fa0020"
+},
+{
+"frame": 411,
+"frames": 1,
+"buttons_hex": "0x3fd0020"
+},
+{
+"frame": 412,
+"frames": 1,
+"buttons_hex": "0x3fc0020"
+},
+{
+"frame": 413,
+"frames": 50,
+"buttons_hex": "0x0"
+},
+{
+"frame": 463,
+"frames": 14,
+"buttons_hex": "0x1fd0020"
+},
+{
+"frame": 477,
+"frames": 1,
+"buttons_hex": "0xfde0020"
+},
+{
+"frame": 478,
+"frames": 1,
+"buttons_hex": "0x6fe0020"
+},
+{
+"frame": 479,
+"frames": 4,
+"buttons_hex": "0x3fe0020"
+},
+{
+"frame": 483,
+"frames": 3,
+"buttons_hex": "0x4fd0020"
+},
+{
+"frame": 486,
+"frames": 1,
+"buttons_hex": "0x4fe0020"
+},
+{
+"frame": 487,
+"frames": 3,
+"buttons_hex": "0x4fd0020"
+},
+{
+"frame": 490,
+"frames": 5,
+"buttons_hex": "0x5fd0020"
+},
+{
+"frame": 495,
+"frames": 2,
+"buttons_hex": "0x5fc0020"
+},
+{
+"frame": 497,
+"frames": 1,
+"buttons_hex": "0x6fc0020"
+},
+{
+"frame": 498,
+"frames": 2,
+"buttons_hex": "0x2fc0020"
+},
+{
+"frame": 500,
+"frames": 7,
+"buttons_hex": "0x3fc0020"
+},
+{
+"frame": 507,
+"frames": 7,
+"buttons_hex": "0x4fc0020"
+},
+{
+"frame": 514,
+"frames": 4,
+"buttons_hex": "0x5fc0020"
+},
+{
+"frame": 518,
+"frames": 3,
+"buttons_hex": "0x5fd0020"
+},
+{
+"frame": 521,
+"frames": 1,
+"buttons_hex": "0x6fc00a0"
+},
+{
+"frame": 522,
+"frames": 1,
+"buttons_hex": "0x2fa0020"
+},
+{
+"frame": 523,
+"frames": 1,
+"buttons_hex": "0x2000020"
+},
+{
+"frame": 524,
+"frames": 2,
+"buttons_hex": "0x3000020"
+},
+{
+"frame": 526,
+"frames": 1,
+"buttons_hex": "0x3010020"
+},
+{
+"frame": 527,
+"frames": 1,
+"buttons_hex": "0x3020020"
+},
+{
+"frame": 528,
+"frames": 2,
+"buttons_hex": "0x3030020"
+},
+{
+"frame": 530,
+"frames": 1,
+"buttons_hex": "0x3040020"
+},
+{
+"frame": 531,
+"frames": 1,
+"buttons_hex": "0x3050020"
+},
+{
+"frame": 532,
+"frames": 1,
+"buttons_hex": "0x4060020"
+},
+{
+"frame": 533,
+"frames": 2,
+"buttons_hex": "0x4010020"
+},
+{
+"frame": 535,
+"frames": 1,
+"buttons_hex": "0x4020020"
+},
+{
+"frame": 536,
+"frames": 1,
+"buttons_hex": "0x4030020"
+},
+{
+"frame": 537,
+"frames": 2,
+"buttons_hex": "0x4040020"
+},
+{
+"frame": 539,
+"frames": 1,
+"buttons_hex": "0x4050020"
+},
+{
+"frame": 540,
+"frames": 1,
+"buttons_hex": "0x5060020"
+},
+{
+"frame": 541,
+"frames": 2,
+"buttons_hex": "0x5010020"
+},
+{
+"frame": 543,
+"frames": 1,
+"buttons_hex": "0x5020020"
+},
+{
+"frame": 544,
+"frames": 1,
+"buttons_hex": "0x5030020"
+},
+{
+"frame": 545,
+"frames": 2,
+"buttons_hex": "0x5040020"
+},
+{
+"frame": 547,
+"frames": 1,
+"buttons_hex": "0x6050020"
+},
+{
+"frame": 548,
+"frames": 1,
+"buttons_hex": "0x2060020"
+},
+{
+"frame": 549,
+"frames": 1,
+"buttons_hex": "0x2010020"
+},
+{
+"frame": 550,
+"frames": 1,
+"buttons_hex": "0x3010020"
+},
+{
+"frame": 551,
+"frames": 1,
+"buttons_hex": "0x3020020"
+},
+{
+"frame": 552,
+"frames": 2,
+"buttons_hex": "0x3030020"
+},
+{
+"frame": 554,
+"frames": 1,
+"buttons_hex": "0x3040020"
+},
+{
+"frame": 555,
+"frames": 2,
+"buttons_hex": "0x3050020"
+},
+{
+"frame": 557,
+"frames": 1,
+"buttons_hex": "0x4060020"
+},
+{
+"frame": 558,
+"frames": 1,
+"buttons_hex": "0x4010020"
+},
+{
+"frame": 559,
+"frames": 1,
+"buttons_hex": "0x4020020"
+},
+{
+"frame": 560,
+"frames": 2,
+"buttons_hex": "0x4030020"
+},
+{
+"frame": 562,
+"frames": 1,
+"buttons_hex": "0x4040020"
+},
+{
+"frame": 563,
+"frames": 1,
+"buttons_hex": "0x4050020"
+},
+{
+"frame": 564,
+"frames": 50,
+"buttons_hex": "0x0"
+},
+{
+"frame": 614,
+"frames": 3,
+"buttons_hex": "0xa0020"
+},
+{
+"frame": 617,
+"frames": 3,
+"buttons_hex": "0xb0020"
+},
+{
+"frame": 620,
+"frames": 1,
+"buttons_hex": "0xa0020"
+},
+{
+"frame": 621,
+"frames": 1,
+"buttons_hex": "0x90020"
+},
+{
+"frame": 622,
+"frames": 1,
+"buttons_hex": "0x80020"
+},
+{
+"frame": 623,
+"frames": 2,
+"buttons_hex": "0x70020"
+},
+{
+"frame": 625,
+"frames": 2,
+"buttons_hex": "0x60020"
+},
+{
+"frame": 627,
+"frames": 1,
+"buttons_hex": "0x50020"
+},
+{
+"frame": 628,
+"frames": 1,
+"buttons_hex": "0x340020"
+},
+{
+"frame": 629,
+"frames": 1,
+"buttons_hex": "0x40020"
+},
+{
+"frame": 630,
+"frames": 1,
+"buttons_hex": "0x60020"
+},
+{
+"frame": 631,
+"frames": 1,
+"buttons_hex": "0x10020"
+},
+{
+"frame": 632,
+"frames": 1,
+"buttons_hex": "0x20020"
+},
+{
+"frame": 633,
+"frames": 1,
+"buttons_hex": "0x40020"
+},
+{
+"frame": 634,
+"frames": 1,
+"buttons_hex": "0x50020"
+},
+{
+"frame": 635,
+"frames": 1,
+"buttons_hex": "0x60020"
+},
+{
+"frame": 636,
+"frames": 1,
+"buttons_hex": "0x1020020"
+},
+{
+"frame": 637,
+"frames": 1,
+"buttons_hex": "0x1030020"
+},
+{
+"frame": 638,
+"frames": 1,
+"buttons_hex": "0x1040020"
+},
+{
+"frame": 639,
+"frames": 1,
+"buttons_hex": "0x1060020"
+},
+{
+"frame": 640,
+"frames": 1,
+"buttons_hex": "0x1010020"
+},
+{
+"frame": 641,
+"frames": 1,
+"buttons_hex": "0x1030020"
+},
+{
+"frame": 642,
+"frames": 1,
+"buttons_hex": "0x1040020"
+},
+{
+"frame": 643,
+"frames": 1,
+"buttons_hex": "0x1050020"
+},
+{
+"frame": 644,
+"frames": 1,
+"buttons_hex": "0x2060020"
+},
+{
+"frame": 645,
+"frames": 1,
+"buttons_hex": "0x2020020"
+},
+{
+"frame": 646,
+"frames": 1,
+"buttons_hex": "0x2030020"
+},
+{
+"frame": 647,
+"frames": 1,
+"buttons_hex": "0x2040020"
+},
+{
+"frame": 648,
+"frames": 1,
+"buttons_hex": "0x2050020"
+},
+{
+"frame": 649,
+"frames": 1,
+"buttons_hex": "0x2070020"
+},
+{
+"frame": 650,
+"frames": 1,
+"buttons_hex": "0x2010020"
+},
+{
+"frame": 651,
+"frames": 1,
+"buttons_hex": "0x3030020"
+},
+{
+"frame": 652,
+"frames": 1,
+"buttons_hex": "0x3040020"
+},
+{
+"frame": 653,
+"frames": 1,
+"buttons_hex": "0x3050020"
+},
+{
+"frame": 654,
+"frames": 1,
+"buttons_hex": "0x3060020"
+},
+{
+"frame": 655,
+"frames": 1,
+"buttons_hex": "0x3020020"
+},
+{
+"frame": 656,
+"frames": 1,
+"buttons_hex": "0x3030020"
+},
+{
+"frame": 657,
+"frames": 1,
+"buttons_hex": "0x3040020"
+},
+{
+"frame": 658,
+"frames": 1,
+"buttons_hex": "0x4050020"
+},
+{
+"frame": 659,
+"frames": 1,
+"buttons_hex": "0x4060020"
+},
+{
+"frame": 660,
+"frames": 1,
+"buttons_hex": "0x4020020"
+},
+{
+"frame": 661,
+"frames": 1,
+"buttons_hex": "0x4030020"
+},
+{
+"frame": 662,
+"frames": 1,
+"buttons_hex": "0x4040020"
+},
+{
+"frame": 663,
+"frames": 1,
+"buttons_hex": "0x4050020"
+},
+{
+"frame": 664,
+"frames": 1,
+"buttons_hex": "0x5060020"
+},
+{
+"frame": 665,
+"frames": 1,
+"buttons_hex": "0x5020020"
+},
+{
+"frame": 666,
+"frames": 1,
+"buttons_hex": "0x5030020"
+},
+{
+"frame": 667,
+"frames": 1,
+"buttons_hex": "0x5040020"
+},
+{
+"frame": 668,
+"frames": 1,
+"buttons_hex": "0x5050020"
+},
+{
+"frame": 669,
+"frames": 1,
+"buttons_hex": "0x5060020"
+},
+{
+"frame": 670,
+"frames": 1,
+"buttons_hex": "0x5010020"
+},
+{
+"frame": 671,
+"frames": 1,
+"buttons_hex": "0x6030020"
+},
+{
+"frame": 672,
+"frames": 1,
+"buttons_hex": "0x2040020"
+},
+{
+"frame": 673,
+"frames": 1,
+"buttons_hex": "0x30500a0"
+},
+{
+"frame": 674,
+"frames": 1,
+"buttons_hex": "0x3060020"
+},
+{
+"frame": 675,
+"frames": 1,
+"buttons_hex": "0x3010020"
+},
+{
+"frame": 676,
+"frames": 1,
+"buttons_hex": "0x3020020"
+},
+{
+"frame": 677,
+"frames": 1,
+"buttons_hex": "0x3030020"
+},
+{
+"frame": 678,
+"frames": 8,
+"buttons_hex": "0x0"
+},
+{
+"frame": 686,
+"frames": 1,
+"buttons_hex": "0xdd000000"
+},
+{
+"frame": 687,
+"frames": 1,
+"buttons_hex": "0xde000000"
+},
+{
+"frame": 688,
+"frames": 1,
+"buttons_hex": "0xe0000000"
+},
+{
+"frame": 689,
+"frames": 1,
+"buttons_hex": "0xe3000000"
+},
+{
+"frame": 690,
+"frames": 1,
+"buttons_hex": "0xe6000000"
+},
+{
+"frame": 691,
+"frames": 1,
+"buttons_hex": "0xe6010000"
+},
+{
+"frame": 692,
+"frames": 3,
+"buttons_hex": "0xe8000000"
+},
+{
+"frame": 695,
+"frames": 2,
+"buttons_hex": "0xe9000000"
+},
+{
+"frame": 697,
+"frames": 1,
+"buttons_hex": "0xea000000"
+},
+{
+"frame": 698,
+"frames": 1,
+"buttons_hex": "0xeb000000"
+},
+{
+"frame": 699,
+"frames": 1,
+"buttons_hex": "0xec000000"
+},
+{
+"frame": 700,
+"frames": 1,
+"buttons_hex": "0xed000000"
+},
+{
+"frame": 701,
+"frames": 1,
+"buttons_hex": "0xee000000"
+},
+{
+"frame": 702,
+"frames": 1,
+"buttons_hex": "0xef000000"
+},
+{
+"frame": 703,
+"frames": 1,
+"buttons_hex": "0xf0000040"
+},
+{
+"frame": 704,
+"frames": 1,
+"buttons_hex": "0xf1000040"
+},
+{
+"frame": 705,
+"frames": 1,
+"buttons_hex": "0xf3010040"
+},
+{
+"frame": 706,
+"frames": 1,
+"buttons_hex": "0xf4010000"
+},
+{
+"frame": 707,
+"frames": 1,
+"buttons_hex": "0x1f010020"
+},
+{
+"frame": 708,
+"frames": 1,
+"buttons_hex": "0x22010020"
+},
+{
+"frame": 709,
+"frames": 1,
+"buttons_hex": "0x25010020"
+},
+{
+"frame": 710,
+"frames": 1,
+"buttons_hex": "0x29020020"
+},
+{
+"frame": 711,
+"frames": 1,
+"buttons_hex": "0x2c020020"
+},
+{
+"frame": 712,
+"frames": 1,
+"buttons_hex": "0x30020020"
+},
+{
+"frame": 713,
+"frames": 1,
+"buttons_hex": "0x22020020"
+},
+{
+"frame": 714,
+"frames": 1,
+"buttons_hex": "0x20020020"
+},
+{
+"frame": 715,
+"frames": 1,
+"buttons_hex": "0x1e020020"
+},
+{
+"frame": 716,
+"frames": 50,
+"buttons_hex": "0x0"
+},
+{
+"frame": 766,
+"frames": 2,
+"buttons_hex": "0x1d170020"
+},
+{
+"frame": 768,
+"frames": 4,
+"buttons_hex": "0x1d180020"
+},
+{
+"frame": 772,
+"frames": 1,
+"buttons_hex": "0x13160020"
+},
+{
+"frame": 773,
+"frames": 1,
+"buttons_hex": "0x11130020"
+},
+{
+"frame": 774,
+"frames": 1,
+"buttons_hex": "0x10120020"
+},
+{
+"frame": 775,
+"frames": 1,
+"buttons_hex": "0xf100020"
+},
+{
+"frame": 776,
+"frames": 1,
+"buttons_hex": "0xe0e0020"
+},
+{
+"frame": 777,
+"frames": 1,
+"buttons_hex": "0xd0d0020"
+},
+{
+"frame": 778,
+"frames": 1,
+"buttons_hex": "0xd0c0020"
+},
+{
+"frame": 779,
+"frames": 1,
+"buttons_hex": "0xc0a0020"
+},
+{
+"frame": 780,
+"frames": 1,
+"buttons_hex": "0x50500020"
+},
+{
+"frame": 781,
+"frames": 1,
+"buttons_hex": "0x390f0020"
+},
+{
+"frame": 782,
+"frames": 1,
+"buttons_hex": "0x19020020"
+},
+{
+"frame": 783,
+"frames": 1,
+"buttons_hex": "0xb030020"
+},
+{
+"frame": 784,
+"frames": 1,
+"buttons_hex": "0x5040020"
+},
+{
+"frame": 785,
+"frames": 1,
+"buttons_hex": "0x5050020"
+},
+{
+"frame": 786,
+"frames": 1,
+"buttons_hex": "0x6060020"
+},
+{
+"frame": 787,
+"frames": 1,
+"buttons_hex": "0x2020020"
+},
+{
+"frame": 788,
+"frames": 1,
+"buttons_hex": "0x3030020"
+},
+{
+"frame": 789,
+"frames": 1,
+"buttons_hex": "0x3040020"
+},
+{
+"frame": 790,
+"frames": 1,
+"buttons_hex": "0x3060020"
+},
+{
+"frame": 791,
+"frames": 1,
+"buttons_hex": "0x3010020"
+},
+{
+"frame": 792,
+"frames": 1,
+"buttons_hex": "0x3020020"
+},
+{
+"frame": 793,
+"frames": 1,
+"buttons_hex": "0x3040020"
+},
+{
+"frame": 794,
+"frames": 1,
+"buttons_hex": "0x4050020"
+},
+{
+"frame": 795,
+"frames": 1,
+"buttons_hex": "0x4060020"
+},
+{
+"frame": 796,
+"frames": 1,
+"buttons_hex": "0x4010020"
+},
+{
+"frame": 797,
+"frames": 1,
+"buttons_hex": "0x4030020"
+},
+{
+"frame": 798,
+"frames": 1,
+"buttons_hex": "0x4040020"
+},
+{
+"frame": 799,
+"frames": 1,
+"buttons_hex": "0x5050020"
+},
+{
+"frame": 800,
+"frames": 1,
+"buttons_hex": "0x5060020"
+},
+{
+"frame": 801,
+"frames": 1,
+"buttons_hex": "0x5020020"
+},
+{
+"frame": 802,
+"frames": 1,
+"buttons_hex": "0x5030020"
+},
+{
+"frame": 803,
+"frames": 1,
+"buttons_hex": "0x5040020"
+},
+{
+"frame": 804,
+"frames": 1,
+"buttons_hex": "0x6050020"
+},
+{
+"frame": 805,
+"frames": 1,
+"buttons_hex": "0x2060020"
+},
+{
+"frame": 806,
+"frames": 1,
+"buttons_hex": "0x3020020"
+},
+{
+"frame": 807,
+"frames": 1,
+"buttons_hex": "0x3030020"
+},
+{
+"frame": 808,
+"frames": 1,
+"buttons_hex": "0x3040020"
+},
+{
+"frame": 809,
+"frames": 1,
+"buttons_hex": "0x3050020"
+},
+{
+"frame": 810,
+"frames": 1,
+"buttons_hex": "0x3060020"
+},
+{
+"frame": 811,
+"frames": 1,
+"buttons_hex": "0x4020020"
+},
+{
+"frame": 812,
+"frames": 1,
+"buttons_hex": "0x4030020"
+},
+{
+"frame": 813,
+"frames": 1,
+"buttons_hex": "0x4040020"
+},
+{
+"frame": 814,
+"frames": 1,
+"buttons_hex": "0x4050020"
+},
+{
+"frame": 815,
+"frames": 1,
+"buttons_hex": "0x4060020"
+},
+{
+"frame": 816,
+"frames": 1,
+"buttons_hex": "0x5020020"
+},
+{
+"frame": 817,
+"frames": 1,
+"buttons_hex": "0x5030020"
+},
+{
+"frame": 818,
+"frames": 1,
+"buttons_hex": "0x5040020"
+},
+{
+"frame": 819,
+"frames": 1,
+"buttons_hex": "0x5050020"
+},
+{
+"frame": 820,
+"frames": 1,
+"buttons_hex": "0x6060020"
+},
+{
+"frame": 821,
+"frames": 1,
+"buttons_hex": "0x2010020"
+},
+{
+"frame": 822,
+"frames": 1,
+"buttons_hex": "0x3030020"
+},
+{
+"frame": 823,
+"frames": 1,
+"buttons_hex": "0x3040020"
+},
+{
+"frame": 824,
+"frames": 1,
+"buttons_hex": "0x30500a0"
+},
+{
+"frame": 825,
+"frames": 1,
+"buttons_hex": "0x3060020"
+},
+{
+"frame": 826,
+"frames": 1,
+"buttons_hex": "0x3010020"
+},
+{
+"frame": 827,
+"frames": 1,
+"buttons_hex": "0x4020020"
+},
+{
+"frame": 828,
+"frames": 1,
+"buttons_hex": "0x4030020"
+},
+{
+"frame": 829,
+"frames": 1,
+"buttons_hex": "0x4040020"
+},
+{
+"frame": 830,
+"frames": 1,
+"buttons_hex": "0x4050020"
+},
+{
+"frame": 831,
+"frames": 1,
+"buttons_hex": "0x5060020"
+},
+{
+"frame": 832,
+"frames": 1,
+"buttons_hex": "0x5010020"
+},
+{
+"frame": 833,
+"frames": 1,
+"buttons_hex": "0x5020020"
+},
+{
+"frame": 834,
+"frames": 1,
+"buttons_hex": "0x5030020"
+},
+{
+"frame": 835,
+"frames": 1,
+"buttons_hex": "0x6040020"
+},
+{
+"frame": 836,
+"frames": 1,
+"buttons_hex": "0x3050020"
+},
+{
+"frame": 837,
+"frames": 1,
+"buttons_hex": "0x3060020"
+},
+{
+"frame": 838,
+"frames": 1,
+"buttons_hex": "0x3010020"
+},
+{
+"frame": 839,
+"frames": 1,
+"buttons_hex": "0x3020020"
+},
+{
+"frame": 840,
+"frames": 1,
+"buttons_hex": "0x4ff0020"
+},
+{
+"frame": 841,
+"frames": 1,
+"buttons_hex": "0x4fb0020"
+},
+{
+"frame": 842,
+"frames": 1,
+"buttons_hex": "0x4f60020"
+},
+{
+"frame": 843,
+"frames": 1,
+"buttons_hex": "0x4fb0020"
+},
+{
+"frame": 844,
+"frames": 1,
+"buttons_hex": "0x5f70020"
+},
+{
+"frame": 845,
+"frames": 1,
+"buttons_hex": "0x5fb0020"
+},
+{
+"frame": 846,
+"frames": 1,
+"buttons_hex": "0x5f60020"
+},
+{
+"frame": 847,
+"frames": 1,
+"buttons_hex": "0x6fb0020"
+},
+{
+"frame": 848,
+"frames": 1,
+"buttons_hex": "0x2f60020"
+},
+{
+"frame": 849,
+"frames": 1,
+"buttons_hex": "0x3fb0020"
+},
+{
+"frame": 850,
+"frames": 1,
+"buttons_hex": "0x3f70020"
+},
+{
+"frame": 851,
+"frames": 1,
+"buttons_hex": "0x3fa0020"
+},
+{
+"frame": 852,
+"frames": 1,
+"buttons_hex": "0x4fc0020"
+},
+{
+"frame": 853,
+"frames": 1,
+"buttons_hex": "0x4f70020"
+},
+{
+"frame": 854,
+"frames": 1,
+"buttons_hex": "0x4fb0020"
+},
+{
+"frame": 855,
+"frames": 1,
+"buttons_hex": "0x4f60020"
+},
+{
+"frame": 856,
+"frames": 1,
+"buttons_hex": "0x5fb0020"
+},
+{
+"frame": 857,
+"frames": 1,
+"buttons_hex": "0x5f70020"
+},
+{
+"frame": 858,
+"frames": 1,
+"buttons_hex": "0x5fa0020"
+},
+{
+"frame": 859,
+"frames": 1,
+"buttons_hex": "0x6fb0020"
+},
+{
+"frame": 860,
+"frames": 1,
+"buttons_hex": "0x3f70020"
+},
+{
+"frame": 861,
+"frames": 1,
+"buttons_hex": "0x3fb0020"
+},
+{
+"frame": 862,
+"frames": 1,
+"buttons_hex": "0x3f60020"
+},
+{
+"frame": 863,
+"frames": 1,
+"buttons_hex": "0x4fb0020"
+},
+{
+"frame": 864,
+"frames": 1,
+"buttons_hex": "0x4f60020"
+},
+{
+"frame": 865,
+"frames": 1,
+"buttons_hex": "0x4fb0020"
+},
+{
+"frame": 866,
+"frames": 1,
+"buttons_hex": "0x5f60020"
+},
+{
+"frame": 867,
+"frames": 50,
+"buttons_hex": "0x0"
+},
+{
+"frame": 917,
+"frames": 1,
+"buttons_hex": "0xfb030020"
+},
+{
+"frame": 918,
+"frames": 3,
+"buttons_hex": "0xfb020020"
+},
+{
+"frame": 921,
+"frames": 2,
+"buttons_hex": "0xfb010020"
+},
+{
+"frame": 923,
+"frames": 4,
+"buttons_hex": "0xfb000020"
+},
+{
+"frame": 927,
+"frames": 3,
+"buttons_hex": "0xfbff0020"
+},
+{
+"frame": 930,
+"frames": 1,
+"buttons_hex": "0xfcfe0020"
+},
+{
+"frame": 931,
+"frames": 1,
+"buttons_hex": "0xd5e70020"
+},
+{
+"frame": 932,
+"frames": 1,
+"buttons_hex": "0xedfb0020"
+},
+{
+"frame": 933,
+"frames": 1,
+"buttons_hex": "0xf8f70020"
+},
+{
+"frame": 934,
+"frames": 1,
+"buttons_hex": "0xfcfb0020"
+},
+{
+"frame": 935,
+"frames": 1,
+"buttons_hex": "0xfdf70020"
+},
+{
+"frame": 936,
+"frames": 1,
+"buttons_hex": "0xfdfc0020"
+},
+{
+"frame": 937,
+"frames": 1,
+"buttons_hex": "0xfdf80020"
+},
+{
+"frame": 938,
+"frames": 1,
+"buttons_hex": "0xfdfb0020"
+},
+{
+"frame": 939,
+"frames": 1,
+"buttons_hex": "0xfdf70020"
+},
+{
+"frame": 940,
+"frames": 1,
+"buttons_hex": "0xfdfb0020"
+},
+{
+"frame": 941,
+"frames": 1,
+"buttons_hex": "0xfdf70020"
+},
+{
+"frame": 942,
+"frames": 1,
+"buttons_hex": "0xfefc0020"
+},
+{
+"frame": 943,
+"frames": 1,
+"buttons_hex": "0xfef80020"
+},
+{
+"frame": 944,
+"frames": 1,
+"buttons_hex": "0xfefb0020"
+},
+{
+"frame": 945,
+"frames": 1,
+"buttons_hex": "0xfef70020"
+},
+{
+"frame": 946,
+"frames": 1,
+"buttons_hex": "0xfefb0020"
+},
+{
+"frame": 947,
+"frames": 1,
+"buttons_hex": "0xfef70020"
+},
+{
+"frame": 948,
+"frames": 1,
+"buttons_hex": "0xfffc0020"
+},
+{
+"frame": 949,
+"frames": 1,
+"buttons_hex": "0xfff80020"
+},
+{
+"frame": 950,
+"frames": 1,
+"buttons_hex": "0xfffb0020"
+},
+{
+"frame": 951,
+"frames": 1,
+"buttons_hex": "0xfff70020"
+},
+{
+"frame": 952,
+"frames": 1,
+"buttons_hex": "0xfffb00a0"
+},
+{
+"frame": 953,
+"frames": 1,
+"buttons_hex": "0xfff70020"
+},
+{
+"frame": 954,
+"frames": 1,
+"buttons_hex": "0xfb0020"
+},
+{
+"frame": 955,
+"frames": 1,
+"buttons_hex": "0xf70020"
+},
+{
+"frame": 956,
+"frames": 1,
+"buttons_hex": "0xfb0020"
+},
+{
+"frame": 957,
+"frames": 1,
+"buttons_hex": "0xf70020"
+},
+{
+"frame": 958,
+"frames": 1,
+"buttons_hex": "0xfb0020"
+},
+{
+"frame": 959,
+"frames": 1,
+"buttons_hex": "0xf70020"
+},
+{
+"frame": 960,
+"frames": 1,
+"buttons_hex": "0xfb0020"
+},
+{
+"frame": 961,
+"frames": 1,
+"buttons_hex": "0xf70020"
+},
+{
+"frame": 962,
+"frames": 1,
+"buttons_hex": "0xfb0020"
+},
+{
+"frame": 963,
+"frames": 1,
+"buttons_hex": "0xf70020"
+},
+{
+"frame": 964,
+"frames": 1,
+"buttons_hex": "0xfb0020"
+},
+{
+"frame": 965,
+"frames": 1,
+"buttons_hex": "0x1f70020"
+},
+{
+"frame": 966,
+"frames": 1,
+"buttons_hex": "0x1fb0020"
+},
+{
+"frame": 967,
+"frames": 1,
+"buttons_hex": "0x1f70020"
+},
+{
+"frame": 968,
+"frames": 1,
+"buttons_hex": "0x1fb0020"
+},
+{
+"frame": 969,
+"frames": 1,
+"buttons_hex": "0x1f70020"
+},
+{
+"frame": 970,
+"frames": 1,
+"buttons_hex": "0x1fb0020"
+},
+{
+"frame": 971,
+"frames": 1,
+"buttons_hex": "0x2f60020"
+},
+{
+"frame": 972,
+"frames": 1,
+"buttons_hex": "0x2fb0020"
+},
+{
+"frame": 973,
+"frames": 1,
+"buttons_hex": "0x2f70020"
+},
+{
+"frame": 974,
+"frames": 1,
+"buttons_hex": "0x2fb0020"
+},
+{
+"frame": 975,
+"frames": 1,
+"buttons_hex": "0x2f70020"
+},
+{
+"frame": 976,
+"frames": 1,
+"buttons_hex": "0x3fb0020"
+},
+{
+"frame": 977,
+"frames": 1,
+"buttons_hex": "0x3f60020"
+},
+{
+"frame": 978,
+"frames": 1,
+"buttons_hex": "0x4fa0020"
+},
+{
+"frame": 979,
+"frames": 1,
+"buttons_hex": "0x4fb0020"
+},
+{
+"frame": 980,
+"frames": 1,
+"buttons_hex": "0x4f50020"
+},
+{
+"frame": 981,
+"frames": 1,
+"buttons_hex": "0x5fb0020"
+},
+{
+"frame": 982,
+"frames": 1,
+"buttons_hex": "0x5f50020"
+},
+{
+"frame": 983,
+"frames": 1,
+"buttons_hex": "0x6fa0020"
+},
+{
+"frame": 984,
+"frames": 1,
+"buttons_hex": "0x3fb0020"
+},
+{
+"frame": 985,
+"frames": 1,
+"buttons_hex": "0x3f50020"
+},
+{
+"frame": 986,
+"frames": 3,
+"buttons_hex": "0x4fa0020"
+},
+{
+"frame": 989,
+"frames": 2,
+"buttons_hex": "0x5fa0020"
+},
+{
+"frame": 991,
+"frames": 1,
+"buttons_hex": "0x6f90020"
+},
+{
+"frame": 992,
+"frames": 1,
+"buttons_hex": "0x3fa0020"
+},
+{
+"frame": 993,
+"frames": 1,
+"buttons_hex": "0x4fa0020"
+},
+{
+"frame": 994,
+"frames": 1,
+"buttons_hex": "0x4f90020"
+},
+{
+"frame": 995,
+"frames": 1,
+"buttons_hex": "0x5f90020"
+},
+{
+"frame": 996,
+"frames": 1,
+"buttons_hex": "0x5fa0020"
+},
+{
+"frame": 997,
+"frames": 1,
+"buttons_hex": "0x6f90020"
+},
+{
+"frame": 998,
+"frames": 2,
+"buttons_hex": "0x3f90020"
+},
+{
+"frame": 1000,
+"frames": 1,
+"buttons_hex": "0x4f80020"
+},
+{
+"frame": 1001,
+"frames": 1,
+"buttons_hex": "0x5f90020"
+},
+{
+"frame": 1002,
+"frames": 1,
+"buttons_hex": "0x5f80020"
+},
+{
+"frame": 1003,
+"frames": 1,
+"buttons_hex": "0x6f90020"
+},
+{
+"frame": 1004,
+"frames": 1,
+"buttons_hex": "0x3f80020"
+},
+{
+"frame": 1005,
+"frames": 2,
+"buttons_hex": "0x4f80020"
+},
+{
+"frame": 1007,
+"frames": 1,
+"buttons_hex": "0x5f70020"
+},
+{
+"frame": 1008,
+"frames": 1,
+"buttons_hex": "0x6f80020"
+},
+{
+"frame": 1009,
+"frames": 1,
+"buttons_hex": "0x3f70020"
+},
+{
+"frame": 1010,
+"frames": 1,
+"buttons_hex": "0x4f70020"
+},
+{
+"frame": 1011,
+"frames": 2,
+"buttons_hex": "0x5f70020"
+},
+{
+"frame": 1013,
+"frames": 1,
+"buttons_hex": "0x6f60020"
+},
+{
+"frame": 1014,
+"frames": 1,
+"buttons_hex": "0x3f70020"
+},
+{
+"frame": 1015,
+"frames": 1,
+"buttons_hex": "0x4f60020"
+},
+{
+"frame": 1016,
+"frames": 1,
+"buttons_hex": "0x5f50020"
+},
+{
+"frame": 1017,
+"frames": 1,
+"buttons_hex": "0x6f60020"
+},
+{
+"frame": 1018,
+"frames": 1,
+"buttons_hex": "0x3f50020"
+},
+{
+"frame": 1019,
+"frames": 1,
+"buttons_hex": "0x4f50020"
+},
+{
+"frame": 1020,
+"frames": 1,
+"buttons_hex": "0x5f50020"
+},
+{
+"frame": 1021,
+"frames": 1,
+"buttons_hex": "0x6f40020"
+},
+{
+"frame": 1022,
+"frames": 1,
+"buttons_hex": "0x3f40020"
+},
+{
+"frame": 1023,
+"frames": 1,
+"buttons_hex": "0x4f40020"
+},
+{
+"frame": 1024,
+"frames": 1,
+"buttons_hex": "0x5f30020"
+},
+{
+"frame": 1025,
+"frames": 56,
+"buttons_hex": "0x0"
+},
+{
+"frame": 1081,
+"frames": 1,
+"buttons_hex": "0xff050020"
+},
+{
+"frame": 1082,
+"frames": 1,
+"buttons_hex": "0xff040020"
+},
+{
+"frame": 1083,
+"frames": 1,
+"buttons_hex": "0xff030020"
+},
+{
+"frame": 1084,
+"frames": 1,
+"buttons_hex": "0xff010020"
+},
+{
+"frame": 1085,
+"frames": 1,
+"buttons_hex": "0xff000020"
+},
+{
+"frame": 1086,
+"frames": 1,
+"buttons_hex": "0xffff0020"
+},
+{
+"frame": 1087,
+"frames": 1,
+"buttons_hex": "0xfffe0020"
+},
+{
+"frame": 1088,
+"frames": 1,
+"buttons_hex": "0xfffc0020"
+},
+{
+"frame": 1089,
+"frames": 1,
+"buttons_hex": "0xfffb0020"
+},
+{
+"frame": 1090,
+"frames": 2,
+"buttons_hex": "0xfff90020"
+},
+{
+"frame": 1092,
+"frames": 1,
+"buttons_hex": "0xfff80020"
+},
+{
+"frame": 1093,
+"frames": 2,
+"buttons_hex": "0xfff70020"
+},
+{
+"frame": 1095,
+"frames": 1,
+"buttons_hex": "0xf7b00020"
+},
+{
+"frame": 1096,
+"frames": 1,
+"buttons_hex": "0xfce90020"
+},
+{
+"frame": 1097,
+"frames": 1,
+"buttons_hex": "0xfcf40020"
+},
+{
+"frame": 1098,
+"frames": 1,
+"buttons_hex": "0xfdf60020"
+},
+{
+"frame": 1099,
+"frames": 4,
+"buttons_hex": "0xfdf50020"
+},
+{
+"frame": 1103,
+"frames": 3,
+"buttons_hex": "0xfef50020"
+},
+{
+"frame": 1106,
+"frames": 1,
+"buttons_hex": "0xfef40020"
+},
+{
+"frame": 1107,
+"frames": 1,
+"buttons_hex": "0xf0500020"
+},
+{
+"frame": 1108,
+"frames": 1,
+"buttons_hex": "0xf9500020"
+},
+{
+"frame": 1109,
+"frames": 2,
+"buttons_hex": "0xfd500020"
+},
+{
+"frame": 1111,
+"frames": 2,
+"buttons_hex": "0xfe500020"
+},
+{
+"frame": 1113,
+"frames": 1,
+"buttons_hex": "0xfe0b0020"
+},
+{
+"frame": 1114,
+"frames": 1,
+"buttons_hex": "0xfef80020"
+},
+{
+"frame": 1115,
+"frames": 1,
+"buttons_hex": "0xfef60020"
+},
+{
+"frame": 1116,
+"frames": 1,
+"buttons_hex": "0xfff600a0"
+},
+{
+"frame": 1117,
+"frames": 2,
+"buttons_hex": "0xfff60020"
+},
+{
+"frame": 1119,
+"frames": 1,
+"buttons_hex": "0xfff50020"
+},
+{
+"frame": 1120,
+"frames": 1,
+"buttons_hex": "0xfff60020"
+},
+{
+"frame": 1121,
+"frames": 1,
+"buttons_hex": "0xf50020"
+},
+{
+"frame": 1122,
+"frames": 1,
+"buttons_hex": "0x0"
+},
+{
+"frame": 1123,
+"frames": 35,
+"buttons_hex": "0x1000"
+},
+{
+"frame": 1158,
+"frames": 3,
+"buttons_hex": "0x1100"
+},
+{
+"frame": 1161,
+"frames": 4,
+"buttons_hex": "0x1000"
+},
+{
+"frame": 1165,
+"frames": 1,
+"buttons_hex": "0x0"
+},
+{
+"frame": 1166,
+"frames": 10,
+"buttons_hex": "0x1000"
+},
+{
+"frame": 1176,
+"frames": 3,
+"buttons_hex": "0x1100"
+},
+{
+"frame": 1179,
+"frames": 9,
+"buttons_hex": "0x1000"
+},
+{
+"frame": 1188,
+"frames": 26,
+"buttons_hex": "0x0"
+},
+{
+"frame": 1214,
+"frames": 39,
+"buttons_hex": "0x1000"
+},
+{
+"frame": 1253,
+"frames": 1,
+"buttons_hex": "0x381000"
+},
+{
+"frame": 1254,
+"frames": 1,
+"buttons_hex": "0x331000"
+},
+{
+"frame": 1255,
+"frames": 2,
+"buttons_hex": "0x371000"
+},
+{
+"frame": 1257,
+"frames": 1,
+"buttons_hex": "0x3b1000"
+},
+{
+"frame": 1258,
+"frames": 3,
+"buttons_hex": "0x371000"
+},
+{
+"frame": 1261,
+"frames": 1,
+"buttons_hex": "0x321000"
+},
+{
+"frame": 1262,
+"frames": 1,
+"buttons_hex": "0x1000"
+},
+{
+"frame": 1263,
+"frames": 6,
+"buttons_hex": "0x1020"
+},
+{
+"frame": 1269,
+"frames": 1,
+"buttons_hex": "0x27501020"
+},
+{
+"frame": 1270,
+"frames": 7,
+"buttons_hex": "0x501020"
+},
+{
+"frame": 1277,
+"frames": 1,
+"buttons_hex": "0x111020"
+},
+{
+"frame": 1278,
+"frames": 13,
+"buttons_hex": "0xe1020"
+},
+{
+"frame": 1291,
+"frames": 2,
+"buttons_hex": "0x10a0"
+},
+{
+"frame": 1293,
+"frames": 8,
+"buttons_hex": "0x1020"
+}
+]

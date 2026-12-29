@@ -1,0 +1,1 @@
+python3 ph.py /srv/bz/w/gr1 /srv/bz/w/gx0 /srv/bz/w/gx1 /srv/bz/w/gx2 /srv/bz/w/gx3 | cut -c1-420 > last; awk '{d=$6-$4; if(d<0)d=-d; s+=d; if(d)print $1,$2,$4,$6} END{print "sum",s}' last | tr '\n' ';'; echo

@@ -1,0 +1,26 @@
+# zoom + track one Lapras, log real focus. args: tag state beh cright_ls z0 z1(mt) every
+import sys,shutil,math,os; sys.path[:0]=['/tmp/w/emu','/srv/lp']
+from emun import *; from c2 import pokes,snap; from bot import Bot
+from PIL import Image,ImageDraw
+tag,bh,cr,z0,z1,ev=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]),float(sys.argv[4]),float(sys.argv[5]),int(sys.argv[6]); hold=int(sys.argv[7]) if len(sys.argv)>7 else 4096
+e=Emu('/tmp/w/snap.z64','c'+tag); shutil.copy('/tmp/w/b0.st',e.R+'state/'); B=Bot(e); M=0x80366BA4; sh=[]; W=[]
+def cb(e):
+    if e.f==2: e.load('b0.st')
+    if e.f<4: return
+    ls=e.w(0x80040CF4); b=hold; q=e.w(M+8); mt=(e.w(q)+e.rf(M)) if q>>24==0x80 else 0
+    if ls>300: e.ww(0x802CCDFC,1)
+    if ls in(cr,cr+1): b|=0x100
+    if z0<=mt<=z1:
+        b|=0x20; S=snap(e); lp=[p for p in S['p'] if p['id']==131 and p['ud'][0x22]==bh]
+        if lp:
+            p=lp[0]; 
+            if p['flags'] and p['ud'][0x24]>2: e.ww(e.w(p['obj']+0x58)+0x90,2)
+            P=p['P']; E=S['eye']; d=math.hypot(P[0]-E[0],P[2]-E[2]); w,ey,ep=B.aim(S,math.atan2(P[0]-E[0],P[2]-E[2]),math.atan2(P[1]+430-E[1],d),200); b|=w
+            foc=e.w(0x803AE758) and e.w(0x803AE75C)==p['obj']; W.append((ls,round(mt,3),round(p['t']),p['flags'],int(bool(foc)),round(math.degrees(B.view(S)[0]))))
+            if e.f%ev==0: f='/tmp/w/sh/c%s_%d.png'%(tag,e.f); e.shot(f); sh.append((f,str(W[-1])))
+    e.btn.value=b
+    if mt>z1: e.stop()
+e.run(cb); n=len(sh); w=7; o=Image.new('RGB',(w*280,(n+w-1)//w*210))
+for i,(f,t) in enumerate(sh):
+    im=Image.open(f).convert('RGB').resize((280,210)); ImageDraw.Draw(im).text((3,3),t,fill=(255,255,0)); o.paste(im,(i%w*280,i//w*210))
+o.save('/srv/lp/c%s.jpg'%tag); print([x for x in W if x[4]][::3])

@@ -1,0 +1,11 @@
+diff -ru angrylion-rdp-plus/src/core/n64video/rdp.c arp2/src/core/n64video/rdp.c
+--- angrylion-rdp-plus/src/core/n64video/rdp.c	2026-12-24 22:37:38.968326393 +0000
++++ arp2/src/core/n64video/rdp.c	2026-12-24 22:49:16.691291549 +0000
+@@ -674,6 +674,7 @@
+ void rdp_cmd(struct rdp_state* wstate, const uint32_t* args)
+ {
+     uint32_t cmd_id = CMD_ID(args);
++    if (wstate->fb_width != 64 && ((cmd_id >= 8 && cmd_id <= 15) || cmd_id == 0x24 || cmd_id == 0x25 || cmd_id == 0x36)) return;
+     rdp_commands[cmd_id].handler(wstate, args);
+ }
+ 
